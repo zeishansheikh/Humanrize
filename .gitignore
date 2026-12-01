@@ -1,0 +1,19 @@
+# Environment & secrets
+.env
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Resumable checkpoints & raw temp data
+*.checkpoint
+data/raw_human/*
+!data/raw_human/.gitkeep
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
